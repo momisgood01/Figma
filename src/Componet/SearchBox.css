@@ -1,0 +1,35 @@
+/* search-courses */
+
+.search-courses{
+  position: relative;
+  top: 5rem;
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 310px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.search-btn {
+  padding: 8px 3.3rem;
+  border: none;
+  border-radius: 5px;
+  background-image: linear-gradient(90deg, #CD4B06 0%, #007BFF 100%);
+  color: white;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 600px)  {
+  .search-box input {
+  width: 310px;
+  
+}
+.search-btn{
+  padding: 10px 3rem;
+}
+}

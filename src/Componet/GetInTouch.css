@@ -1,0 +1,42 @@
+.get-in-touch{
+    position: relative;
+    top: 14rem;
+    border-radius: 70px 0px 70px;
+    background-image: linear-gradient(90deg, #CD4B06 0%, #007BFF 100%);
+    font-weight: bold;
+    color: white;
+    padding: 3rem;
+    letter-spacing: 1px;  
+   
+}
+
+.get-in-touch-button input{
+ border: none;
+ border-radius: 10px;
+ line-height: 2.3;
+ width: 300px;
+ padding-left: 10px;
+ margin: 5px;
+ 
+}
+.get-in-touch-button button{
+    background: linear-gradient(39.29deg, #F05901 19.34%, #007BFF 80.66%),
+    linear-gradient(90deg, #FF6600 0%, #009DFF 100%);
+    border: none;
+    line-height: 2.6;
+    border-radius: 10px;
+    width: 100px;
+    margin: 5px;
+}
+
+@media screen and (max-width: 600px) {
+    .get-in-touch p {
+        font-size: 0.9rem;
+    }
+    .get-in-touch-button{
+        text-align: left;
+    }
+    .get-in-touch-button input{
+        width: 250px;
+    }
+}
